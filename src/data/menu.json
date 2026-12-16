@@ -1,0 +1,463 @@
+{
+  "categories": [
+    {
+      "id": "mandi",
+      "name": "Arabian Mandi",
+      "cuisine": "Middle Eastern",
+      "totalIdentifiedCount": 42,
+      "portionType": "mandi",
+      "portions": ["Single (1 Pc)", "Half (2 Pcs)", "Full (4 Pcs)", "Jumbo Platter"],
+      "statusNote": "Selected signature Mandi dishes shown · 42 Mandi varieties identified in full menu (remaining entries & prices pending confirmation)"
+    },
+    {
+      "id": "biryani",
+      "name": "Biryani & Pulao",
+      "cuisine": "Indian",
+      "totalIdentifiedCount": 52,
+      "portionType": "biryani",
+      "portions": ["Single", "Regular", "Full", "Family Pack", "Jumbo Pack"],
+      "statusNote": "Selected signature Biryanis & Pulaos shown · 52 Biryani varieties identified in full menu (remaining entries & prices pending confirmation)"
+    },
+    {
+      "id": "veg-starters",
+      "name": "Veg Starters & Quick Bites",
+      "cuisine": "Fusion",
+      "portionType": "standard",
+      "portions": ["Standard"],
+      "statusNote": "Identified vegetarian starters & quick bites · Additional items & prices pending confirmation"
+    },
+    {
+      "id": "non-veg-starters",
+      "name": "Non-Veg & Seafood Starters",
+      "cuisine": "Fusion",
+      "portionType": "standard",
+      "portions": ["Standard"],
+      "statusNote": "Identified non-veg & seafood starters · Additional items & prices pending confirmation"
+    },
+    {
+      "id": "tandoori-kebabs",
+      "name": "Tandoori & Kebabs",
+      "cuisine": "Indian",
+      "portionType": "standard",
+      "portions": ["Standard"],
+      "statusNote": "Identified clay-oven specialties · Additional tandoori items & prices pending confirmation"
+    },
+    {
+      "id": "indian-gravies",
+      "name": "Indian Gravies & Curries",
+      "cuisine": "Indian",
+      "portionType": "standard",
+      "portions": ["Standard"],
+      "statusNote": "Identified signature gravies · Full curry list & prices pending transcription"
+    },
+    {
+      "id": "chinese-wok",
+      "name": "Chinese, Fried Rice & Noodles",
+      "cuisine": "Chinese",
+      "portionType": "standard",
+      "portions": ["Standard"],
+      "statusNote": "Identified wok specialties · Full fried rice & noodle varieties pending transcription"
+    },
+    {
+      "id": "breads-bowls",
+      "name": "Breads & Rice Bowls",
+      "cuisine": "Indian",
+      "portionType": "standard",
+      "portions": ["Standard"],
+      "statusNote": "Category retained from full menu · Individual bread & rice bowl items pending transcription"
+    },
+    {
+      "id": "desserts-beverages",
+      "name": "Desserts & Beverages",
+      "cuisine": "Fusion",
+      "portionType": "standard",
+      "portions": ["Standard"],
+      "statusNote": "Selected sweet & beverage entries · Full dessert & mocktail list pending transcription"
+    }
+  ],
+  "items": [
+    {
+      "id": "arabian-mix-mandi",
+      "name": "Arabian Mix Mandi",
+      "categoryId": "mandi",
+      "cuisine": "Middle Eastern",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/arabian-mandi.jpg",
+      "description": "A celebratory Gulf-style sharing platter pairing fragrant saffron-spiced mandi rice with an assortment of slow-roasted meats, toasted nuts, fried shallots, and traditional tomato dakos.",
+      "portions": ["Half (2 Pcs)", "Full (4 Pcs)", "Jumbo Platter"]
+    },
+    {
+      "id": "arabian-chicken-mandi",
+      "name": "Arabian Chicken Mandi",
+      "categoryId": "mandi",
+      "cuisine": "Middle Eastern",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/arabian-mandi.jpg",
+      "description": "Tender whole-spiced roasted chicken rested over smoky aromatic long-grain mandi rice, finished with cashews, raisins, and roasted garlic sauce.",
+      "portions": ["Single (1 Pc)", "Half (2 Pcs)", "Full (4 Pcs)", "Jumbo Platter"]
+    },
+    {
+      "id": "chicken-drumsticks-mandi",
+      "name": "Chicken Drumsticks Mandi",
+      "categoryId": "mandi",
+      "cuisine": "Middle Eastern",
+      "dietary": "non-veg",
+      "signature": false,
+      "description": "Juicy marinated chicken drumsticks roasted until golden and served over fragrant Arabian mandi rice.",
+      "portions": ["Single (1 Pc)", "Half (2 Pcs)", "Full (4 Pcs)", "Jumbo Platter"]
+    },
+    {
+      "id": "paneer-veg-mandi",
+      "name": "Paneer Veg Mandi",
+      "categoryId": "mandi",
+      "cuisine": "Middle Eastern",
+      "dietary": "veg",
+      "signature": false,
+      "description": "Char-grilled spiced paneer cubes nestled atop fragrant saffron mandi rice with roasted nuts and classic mandi accompaniments.",
+      "portions": ["Single (1 Pc)", "Half (2 Pcs)", "Full (4 Pcs)", "Jumbo Platter"]
+    },
+    {
+      "id": "chicken-dum-biryani",
+      "name": "Chicken Dum Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/dum-biryani.jpg",
+      "description": "Slow-cooked under sealed dum with aged saffron basmati rice, bone-in chicken marinated in warm house spices, caramelized onions, and fresh mint.",
+      "portions": ["Single", "Regular", "Full", "Family Pack", "Jumbo Pack"]
+    },
+    {
+      "id": "gongura-chicken-biryani",
+      "name": "Gongura Chicken Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/dum-biryani.jpg",
+      "description": "A signature Andhra fusion marrying tangy coastal sorrel leaves (gongura) masala with tender spiced chicken and aromatic basmati rice.",
+      "portions": ["Single", "Regular", "Full", "Family Pack", "Jumbo Pack"]
+    },
+    {
+      "id": "ulava-charu-chicken-biryani",
+      "name": "Ulava Charu Chicken Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": true,
+      "description": "Rich Vijayawada-favourite biryani infused with slow-simmered horse gram reduction (ulava charu) and tender spiced chicken.",
+      "portions": ["Single", "Regular", "Full", "Family Pack", "Jumbo Pack"]
+    },
+    {
+      "id": "mutton-fry-biryani",
+      "name": "Mutton Fry Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/dum-biryani.jpg",
+      "description": "Succulent pan-roasted mutton tossed in aromatic black pepper and coastal spices, layered generously over fragrant biryani rice.",
+      "portions": ["Single", "Regular", "Full", "Family Pack", "Jumbo Pack"]
+    },
+    {
+      "id": "mutton-kalimirch-biryani",
+      "name": "Mutton Kalimirch Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": false,
+      "description": "Tender mutton simmered in freshly cracked black peppercorn spice blend paired with long-grain aromatic basmati rice.",
+      "portions": ["Single", "Regular", "Full", "Family Pack", "Jumbo Pack"]
+    },
+    {
+      "id": "special-chicken-biryani",
+      "name": "Special Chicken Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": false,
+      "portions": ["Single", "Regular", "Full", "Family Pack", "Jumbo Pack"]
+    },
+    {
+      "id": "fry-piece-biryani",
+      "name": "Fry Piece Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": false,
+      "portions": ["Single", "Regular", "Full", "Family Pack", "Jumbo Pack"]
+    },
+    {
+      "id": "fusion-non-veg-biryani",
+      "name": "Fusion Non-Veg Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": false,
+      "description": "Heera Fusion's signature celebratory combination featuring chicken, prawns, and egg layered with spiced basmati rice.",
+      "portions": ["Full", "Family Pack", "Jumbo Pack"]
+    },
+    {
+      "id": "fish-biryani",
+      "name": "Fish Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": false,
+      "portions": ["Single", "Regular", "Full", "Family Pack"]
+    },
+    {
+      "id": "chilly-egg-biryani",
+      "name": "Chilly Egg Biryani",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": false,
+      "portions": ["Single", "Regular", "Full"]
+    },
+    {
+      "id": "chicken-pulao",
+      "name": "Chicken Pulao",
+      "categoryId": "biryani",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": false,
+      "portions": ["Single", "Regular", "Full", "Family Pack"]
+    },
+    {
+      "id": "corn-samosa",
+      "name": "Corn Samosa",
+      "categoryId": "veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "veg",
+      "signature": false
+    },
+    {
+      "id": "avocado-spring-rolls",
+      "name": "Avocado Spring Rolls",
+      "categoryId": "veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "veg",
+      "signature": false,
+      "description": "Crisp golden spring roll parcels filled with creamy seasoned avocado and delicate garden aromatics."
+    },
+    {
+      "id": "broccoli-cheese-fritters",
+      "name": "Broccoli Cheese Fritters",
+      "categoryId": "veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "veg",
+      "signature": false
+    },
+    {
+      "id": "french-fries-classic",
+      "name": "French Fries (Plain / Spicy / Piri Piri / Chilli Garlic)",
+      "categoryId": "veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "veg",
+      "signature": false,
+      "portions": ["Plain", "Spicy", "Piri Piri", "Chilli Garlic"]
+    },
+    {
+      "id": "garden-cheese-sandwich",
+      "name": "Garden Cheese Sandwich",
+      "categoryId": "veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "veg",
+      "signature": false
+    },
+    {
+      "id": "paneer-cheese-sandwich",
+      "name": "Paneer Cheese Sandwich",
+      "categoryId": "veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "veg",
+      "signature": false
+    },
+    {
+      "id": "fusion-veg-burger",
+      "name": "Fusion Veg Burger",
+      "categoryId": "veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "veg",
+      "signature": false
+    },
+    {
+      "id": "honey-sesame-chicken",
+      "name": "Honey Sesame Chicken",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Chinese",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/fusion-starters.jpg",
+      "description": "Crisp wok-tossed chicken glazed in amber honey, roasted sesame seeds, and aromatic scallions."
+    },
+    {
+      "id": "crispy-chicken",
+      "name": "Crispy Chicken",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Chinese",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/fusion-starters.jpg",
+      "description": "Crunchy strips of seasoned chicken flash-fried and tossed with vibrant house aromatics."
+    },
+    {
+      "id": "crumb-fried-chicken",
+      "name": "Crumb Fried Chicken",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": false
+    },
+    {
+      "id": "crispy-fried-wings",
+      "name": "Crispy Fried Wings",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": false
+    },
+    {
+      "id": "crispy-chicken-fingers",
+      "name": "Crispy Chicken Fingers",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": false
+    },
+    {
+      "id": "fish-fingers",
+      "name": "Fish Fingers",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": false
+    },
+    {
+      "id": "crumb-fried-fish",
+      "name": "Crumb Fried Fish",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": false
+    },
+    {
+      "id": "crispy-butterfly-shrimp",
+      "name": "Crispy Butterfly Shrimp",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": false,
+      "description": "Golden butterflied prawns coated in light seasoning and crisped to perfection."
+    },
+    {
+      "id": "tandoori-torpedo-shrimp",
+      "name": "Tandoori Torpedo Shrimp",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/fusion-starters.jpg",
+      "description": "Crisp torpedo prawns kissed with warm tandoori spice notes and served with house dip."
+    },
+    {
+      "id": "chicken-cheese-sandwich",
+      "name": "Chicken & Cheese Sandwich",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": false
+    },
+    {
+      "id": "fusion-chicken-burger",
+      "name": "Fusion Chicken Burger",
+      "categoryId": "non-veg-starters",
+      "cuisine": "Fusion",
+      "dietary": "non-veg",
+      "signature": false
+    },
+    {
+      "id": "royal-nawabi-kebab",
+      "name": "Royal Nawabi Kebab",
+      "categoryId": "tandoori-kebabs",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/fusion-starters.jpg",
+      "description": "Melt-in-the-mouth marinated skewers flame-kissed over glowing charcoal with royal aromatic spices."
+    },
+    {
+      "id": "chicken-tikka",
+      "name": "Chicken Tikka",
+      "categoryId": "tandoori-kebabs",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": false,
+      "description": "Boneless chicken morsels marinated in hung curd, Kashmiri chilli, and charred in the clay tandoor."
+    },
+    {
+      "id": "butter-chicken",
+      "name": "Butter Chicken",
+      "categoryId": "indian-gravies",
+      "cuisine": "Indian",
+      "dietary": "non-veg",
+      "signature": true,
+      "image": "/images/indian-curries.jpg",
+      "description": "Tandoor-charred chicken simmered in a velvety heirloom tomato, cultured butter, cream, and fenugreek gravy."
+    },
+    {
+      "id": "paneer-butter-masala",
+      "name": "Paneer Butter Masala",
+      "categoryId": "indian-gravies",
+      "cuisine": "Indian",
+      "dietary": "veg",
+      "signature": true,
+      "image": "/images/indian-curries.jpg",
+      "description": "Soft cottage cheese cubes folded into a rich spiced tomato-cashew makhani sauce finished with kasuri methi."
+    },
+    {
+      "id": "chicken-fried-rice",
+      "name": "Chicken Fried Rice",
+      "categoryId": "chinese-wok",
+      "cuisine": "Chinese",
+      "dietary": "non-veg",
+      "signature": false,
+      "image": "/images/chinese-wok.jpg",
+      "description": "High-flame wok-tossed long-grain rice with tender chicken, spring onions, and savoury seasoning."
+    },
+    {
+      "id": "seafood-fried-rice",
+      "name": "Seafood Fried Rice",
+      "categoryId": "chinese-wok",
+      "cuisine": "Chinese",
+      "dietary": "non-veg",
+      "signature": false,
+      "image": "/images/chinese-wok.jpg",
+      "description": "Aromatic wok-seared rice tossed with fresh seafood, toasted garlic, and crisp scallions."
+    },
+    {
+      "id": "hakka-noodles",
+      "name": "Hakka Noodles (Veg / Egg / Chicken)",
+      "categoryId": "chinese-wok",
+      "cuisine": "Chinese",
+      "dietary": "all",
+      "signature": false,
+      "image": "/images/chinese-wok.jpg",
+      "description": "Silky hand-tossed noodles seared in a smoking wok with crisp julienned vegetables and house sauces.",
+      "portions": ["Veg", "Egg", "Chicken"]
+    },
+    {
+      "id": "gulab-jamun-ice-cream",
+      "name": "Gulab Jamun with Ice Cream",
+      "categoryId": "desserts-beverages",
+      "cuisine": "Indian",
+      "dietary": "veg",
+      "signature": true,
+      "image": "/images/gulab-jamun-dessert.jpg",
+      "description": "Warm khoya dumplings steeped in saffron-cardamom syrup, served alongside chilled creamy vanilla ice cream."
+    }
+  ]
+}
